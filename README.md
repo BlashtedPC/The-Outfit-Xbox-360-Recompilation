@@ -22,7 +22,7 @@
 - Play with a compatible controller or use the keyboard and mouse to participate in firefights. Remap keyboard and mouse controls inspired by modern shooters in RecompLauncher.
 - Prompts switch automatically between your current keybinds and **Xbox, PlayStation, or Nintendo Switch** button icons.
 - Bring your original Xbox 360 DLC, including the Collateral Damage Map Pack and Arnhem Mayhem, and experience all four additional multiplayer maps natively on PC.
-- Fine-tune the picture with full screen and windowed modes, FXAA, anisotropic filtering, VSync, variable refresh rate, and resolutions up to 8K.
+- Fine-tune the picture with full screen and windowed modes, FXAA, anisotropic filtering, VSync, variable refresh rate, resolutions up to 8K, and proper 60 FPS support.
 - Enable HDR in RecompLauncher, with adjustable HDR brightness and automatic SDR fallback.
 - Color-vision options include settings for deuteranopia, protanopia, and tritanopia. Mono audio and high contrast modes have been added as well. 
 
