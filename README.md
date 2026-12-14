@@ -67,7 +67,7 @@ These DLC packs are optional and are not included with the recompilation. If you
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 <p align="center">
-If you do not wish to use RecompLauncher, simply download the latest release manually and extract the ZIP to where your game file and update file are. You can then run the <code>the_outfit_prepare.exe</code> directly on your own without the need for RecompLauncher, in order to recompile the game. You can then play the gaming using the <code>the_outfit.exe</code> in the folder. Please note that this method is less feature rich and it is recommended to use RecompLauncher instead. RecompLauncher offers the definitive experience for The Outfit. 
+If you prefer to play without RecompLauncher, download the latest Windows ZIP from Releases and extract it. Open the extracted folder, double-click Start The Outfit.cmd, and select your own Xbox 360 The Outfit game file and Title Update #2. If any required build tools are missing, setup will ask whether to install them. Once The Outfit finishes building, click OK to play. For future sessions, use the The Outfit (2006) desktop shortcut that setup creates, or double-click Start The Outfit.cmd again. Both launch The Outfit and handle standalone updates. Keep the extracted folder in place so the shortcut can find it. RecompLauncher is still recommended for the full The Outfit experience for an easier flow.
 </p>
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
