@@ -67,7 +67,7 @@ These DLC packs are optional and are not included with the recompilation. If you
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 <p align="center">
-If you do not wish to use RecompLauncher, simply download the latest release manually and extract the ZIP to where your game file and update file are. You can then run the <code>the_outfit_prepare.exe</code> directly on your own without the need for RecompLauncher, in order to recompile the game. You can then play the gaming using the <code>the_outfit.exe</code> in the folder. Please note that this method is less feature rich and it is recommended to use RecompLauncher instead. RecompLauncher offers the definitive experience for Full Auto. 
+If you do not wish to use RecompLauncher, simply download the latest release manually and extract the ZIP to where your game file and update file are. You can then run the <code>the_outfit_prepare.exe</code> directly on your own without the need for RecompLauncher, in order to recompile the game. You can then play the gaming using the <code>the_outfit.exe</code> in the folder. Please note that this method is less feature rich and it is recommended to use RecompLauncher instead. RecompLauncher offers the definitive experience for The Outfit. 
 </p>
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
