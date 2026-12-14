@@ -1,4 +1,4 @@
-<h1 align="center">The Outfit (2006) Xbox 360 Recompilation (Beta)</h1>
+<h1 align="center">The Outfit (2006) Xbox 360 Recompilation</h1>
 
 <p align="center">
 <img src="https://github.com/BlashtedPC/The-Outfit-Xbox-360-Recompilation/blob/main/The%20Outfit%20Title%20Image.jpg" alt="The Outfit Title Image" width="200">
