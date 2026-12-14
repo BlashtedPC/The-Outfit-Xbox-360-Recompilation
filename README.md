@@ -56,7 +56,7 @@ These DLC packs are optional and are not included with the recompilation. If you
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 <p align="center">
-<strong>Recommended Installation:</strong> Install via RecompLauncher's Catalog via Easy Setup. Just search for The Outfit (Xbox 360) in the Catalog, click Install, then click Easy Setup, then select the game file and the update file from your local folder. Done! 
+<strong>Recommended Installation:</strong> Install via RecompLauncher's Catalog via Easy Setup. Just search for The Outfit (Xbox 360) in the Catalog, click Install, then click Easy Setup, then select the game file and the update file from your local folder. The build process will automatically download and install any missing tools on your local machine via PowerShell (CMake, Ninja, LLVM/Clang, Windows C++ Tools, SDK) so you do not have to! Once that is done, any of my recompilation projects in the future will install even quicker on your machine! Done! 
 </p>
 
 <p align="center"><a href="https://recomplauncher.com/game/the-outfit-xbox-360-recompilation"><strong>View The Outfit on RecompLauncher</strong></a></p>
