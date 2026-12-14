@@ -41,7 +41,7 @@ The original Xbox 360 release of The Outfit had two downloadable map packs:
 - Arnhem Mayhem
 - Collateral Damage Map Pack
 
-These DLC are optional and are not included with the recompilation. If you have a lawfully acquired copy of a deck, you can add the files to the DLC folder in order for it to appear in-game. Click Open DLC Folder in RecompLauncher's game settings for The Outfit. No DLC is required to play the base game.
+These DLC are optional and are not included with the recompilation. If you have a lawfully acquired copy of a DLC pack, you can add it to the DLC folder in order for it to appear in-game. Click Open DLC Folder in RecompLauncher's game settings for The Outfit. No DLC is required to play the base game.
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
