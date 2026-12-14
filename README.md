@@ -79,7 +79,7 @@ This is an independent, noncommercial, fan-made research project created with th
 </p>
 
 <p align="center">
-This project does not distribute proprietary The Outfit game files, updates, or code. You must provide your own lawfully acquired copy of The Outfit for Xbox 360. Do not redistribute proprietary The Outfit content unless you have permission from the applicable rights holder or are otherwise permitted by law. This project is available free of charge and does not accept donations or sponsorships.
+This project does not distribute proprietary The Outfit game files, updates, code, or DLC. You must provide your own lawfully acquired copy of The Outfit for Xbox 360 and any DLC you wish to use. Do not redistribute proprietary The Outfit content unless you have permission from the applicable rights holder or are otherwise permitted by law. This project is available free of charge and does not accept donations or sponsorships.
 </p>
 
 <p align="center">
