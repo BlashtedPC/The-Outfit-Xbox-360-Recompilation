@@ -58,23 +58,23 @@ Be sure to check the appropriate in-game menu or multiplayer map selection to se
   <strong>Supported platforms</strong>
 
 
-  <strong>Windows:</strong> Windows 10 (64-bit) or later recommended.
+ <p align="center"> <strong>Windows:</strong> Windows 10 (64-bit) or later recommended.
 </p>
 
 <p align="center">
   <strong>Recommended free space for setup</strong>
 
 
-  <strong>Windows:</strong> 2 GB if the build tools are already installed; 20 GB if setup needs to install Visual Studio Build Tools and the Windows SDK.
+  <p align="center"><strong>Windows:</strong> 2 GB if the build tools are already installed; 20 GB if setup needs to install Visual Studio Build Tools and the Windows SDK.
 </p>
 
 <p align="center">
   <strong>What you need to install</strong>
 
 
-  Your own legally acquired Xbox 360 copy of The Outfit and the Title Update #2 file.
+ <p align="center"> Your own legally acquired Xbox 360 copy of The Outfit and the Title Update #2 file.
 
-  <strong>Windows:</strong> RecompLauncher (recommended) or the standalone ZIP from the Releases section.
+  <p align="center"><strong>Windows:</strong> RecompLauncher (recommended) or the standalone ZIP from the Releases section.
 </p>
 
 <p align="center"><em>Support for macOS, iOS, and Roku is not planned. I'm focusing on platforms that give players more freedom to build, install, and run The Outfit on their own terms, not platforms that restrict your technical freedoms.</em></p>
