@@ -111,7 +111,7 @@ If you want to play without RecompLauncher, download the latest Windows ZIP from
 </p>
 
 <p align="center">
-  <strong>Standalone on Windows:</strong> Paste <code>%LOCALAPPDATA%\The-Outfit-Recomp-versionbin\logs</code> into File Explorer, replacing <code>version</code> with the version you originally installed, for example, <code>1.3.2</code>. Attach the newest <code>the_outfit*.log</code>. If The Outfit installed a standalone update, look in <code>.standalone-updates</code> under that same install folder, then open the newest installed version’s <code>prepared\bin\logs</code> folder. For update failures, attach <code>update.log</code> from <code>.standalone-updates</code>.
+  <strong>Standalone on Windows:</strong> Paste <code>%LOCALAPPDATA%\The-Outfit-Recomp-version\bin\logs</code> into File Explorer, replacing <code>version</code> with the version you originally installed, for example, <code>1.3.2</code>. Attach the newest <code>the_outfit*.log</code>. If The Outfit installed a standalone update, look in <code>.standalone-updates</code> under that same install folder, then open the newest installed version’s <code>prepared\bin\logs</code> folder. For update failures, attach <code>update.log</code> from <code>.standalone-updates</code>.
 </p>
 
 <p align="center">
