@@ -46,7 +46,7 @@ The original Xbox 360 release of The Outfit had two downloadable map packs:
 These DLC packs are optional and are not included with the recompilation. If you have a lawfully acquired copy of a DLC pack, you can add it to the DLC folder in order for it to appear in-game. No DLC is required to play the base game.
 
 - **RecompLauncher:** Open The Outfit’s game settings and click **Open DLC Folder**.
-- **Standalone on Windows:** Open **The Outfit Settings.cmd** from your install folder and use the available DLC folder option if provided by your standalone build.
+- **Standalone on Windows:** Open **The Outfit Settings.cmd** from your install folder and use **Open DLC Folder**.
 
 Be sure to check the appropriate in-game menu or multiplayer map selection to see whether the DLC content was detected.
 
@@ -56,25 +56,30 @@ Be sure to check the appropriate in-game menu or multiplayer map selection to se
 
 <p align="center">
   <strong>Supported platforms</strong>
+</p>
 
-
- <p align="center"> <strong>Windows:</strong> Windows 10 (64-bit) or later recommended.
+<p align="center">
+  <strong>Windows:</strong> Windows 10 (64-bit) or later recommended.
 </p>
 
 <p align="center">
   <strong>Recommended free space for setup</strong>
+</p>
 
-
-  <p align="center"><strong>Windows:</strong> 2 GB if the build tools are already installed; 20 GB if setup needs to install Visual Studio Build Tools and the Windows SDK.
+<p align="center">
+  <strong>Windows:</strong> 2 GB if the build tools are already installed; 20 GB if setup needs to install Visual Studio Build Tools and the Windows SDK.
 </p>
 
 <p align="center">
   <strong>What you need to install</strong>
+</p>
 
+<p align="center">
+  Your own legally acquired Xbox 360 copy of The Outfit and the Title Update #2 file.
+</p>
 
- <p align="center"> Your own legally acquired Xbox 360 copy of The Outfit and the Title Update #2 file.
-
-  <p align="center"><strong>Windows:</strong> RecompLauncher (recommended) or the standalone ZIP from the Releases section.
+<p align="center">
+  <strong>Windows:</strong> RecompLauncher (recommended) or the standalone ZIP from the Releases section.
 </p>
 
 <p align="center"><em>Support for macOS, iOS, and Roku is not planned. I'm focusing on platforms that give players more freedom to build, install, and run The Outfit on their own terms, not platforms that restrict your technical freedoms.</em></p>
