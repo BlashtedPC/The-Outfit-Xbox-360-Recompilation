@@ -14,7 +14,7 @@
 
 <h2 align="center">RexLiveless, Multiplayer, Leaderboards, and Achievements</h2>
 
-- The **RexLiveless Guide** brings back customizable profiles and gamerpics, friends lists, messaging, notifications, game invites, auto sign-in, and customizable Guide themes. Open Friends and Achievements directly from The Outfit’s menus or via the Guide.
+- The **RexLiveless Guide** brings back customizable profiles and gamerpics, friends lists, messaging, notifications, game invites, auto sign-in, and customizable Guide themes. Open **Friends** and **Achievements** directly from The Outfit’s menus or via the Guide. Press the tilde key (`~`) or your controller’s **Guide** button to open the **RexLiveless Guide**. You can change the keyboard shortcut in **Keyboard & Mouse → RexLiveless Guide**.
 - Battle through the single-player campaign, team up with a friend in 2-player co-op, or engage in destructive firefights with up to 8 players online. Enjoy local split-screen, host custom matches, join ranked or casual lobbies, and compete in Deathmatch, Strategic Victory, and Destruction game modes.
 - Compare scores with friends and see where you rank on the worldwide leaderboards through RexLiveless and RecompLauncher integration.
 - Unlock the original The Outfit achievements through RexLiveless and RecompLauncher.
