@@ -1,7 +1,7 @@
-<h1 align="center">The Outfit (2006) Xbox 360 Recompilation</h1>
+<h1 align="center">The Outfit (2006) Xbox 360 Recompilation (Beta)</h1>
 
 <p align="center">
-<img src="https://github.com/BlashtedPC/The-Outfit-Xbox-360-Recompilation/blob/main/The%20Outfit%20Title%20Image.jpg?raw=true" alt="The Outfit Title Image" width="200">
+<img src="https://github.com/BlashtedPC/The-Outfit-Xbox-360-Recompilation/blob/main/The%20Outfit%20Title%20Image.jpg" alt="The Outfit Title Image" width="200">
 </p>
 
 <h1 align="center">Twenty years later, The Outfit is back.</h1>
@@ -10,45 +10,54 @@
   Originally developed by Relic Entertainment, the Xbox 360 tactical action classic The Outfit (2006) returns as a native PC experience.
 </p>
 
+<p align="center"><strong>DISCLAIMER: This is a beta release for Windows only. Linux and Android will arrive in the future. You may encounter bugs, crashes, and performance issues, including frame rate drops during sessions. Some listed features may be absent or not fully functional depending on the beta build.</strong></p>
+
 ---
 
-<h2 align="center">RexLiveless, Multiplayer, Leaderboards, and Achievements</h2>
+<h2 align="center">RexLiveless, Multiplayer, Leaderboards, Achievements, Progression, and Challenges</h2>
 
 - The **RexLiveless Guide** brings back customizable profiles and gamerpics, friends lists, messaging, notifications, game invites, auto sign-in, and customizable Guide themes. Open **Friends** and **Achievements** directly from The Outfit’s menus or via the Guide. Press the tilde key (`~`) or your controller’s **Guide** button to open the **RexLiveless Guide**. You can change the keyboard shortcut in **Keyboard & Mouse → RexLiveless Guide**.
-- Battle through the single-player campaign, team up with a friend in 2-player co-op, or engage in destructive firefights with up to 8 players online. Enjoy local split-screen, host custom matches, join ranked or casual lobbies, and compete in Deathmatch, Strategic Victory, and Destruction game modes.
-- Compare scores with friends and see where you rank on the worldwide leaderboards through RexLiveless and RecompLauncher integration.
-- Unlock the original The Outfit achievements through RexLiveless and RecompLauncher.
+- Fight your way through Campaign mode solo or bring a friend for some couch co-op, or take the fight online with up to 3 others . Find a match or host your own lobby through RexLiveless.
+- Compare scores with friends and see where you rank on the worldwide leaderboards through RexLiveless and RecompLauncher integration (if used).
+- Revisit players from your online matches under **Social → Recent Players**. Open **Games & Apps → Progression** to see your online level, campaign record, achievement progress, and battlefield stats.
+- Unlock the original The Outfit achievements through RexLiveless and RecompLauncher (if used).
+- **Cross-platform play and cross-saves:** Play with friends across compatible platforms and pick up your save on another supported device.
+- Streaming and social: Streamer Mode hides private messages, invites, and lobby details. The OBS overlay shows public match information only. Discord Rich Presence and Join Game are opt-in. In private, unranked lobbies, let Twitch or YouTube viewers vote on the next map or gamemode, with the host making the final call.
+- Take on optional rotating challenges **Friday, Saturday, and Sunday, from 6 p.m. to midnight local time**. Check the right side of the main menu to see what’s live or coming up next. Finish campaign missions again on harder difficulty, dominate the battlefield online by winning matches, or reach a killstreak to earn custom skins, nameplates, and lobby frames.
+- Progress from level 1 to 100 and show off your level next to your name in lobbies.
+- Reach level 100 to automatically advance to the next Prestige and start back at level 1 without losing any unlocks. Each of the 10 Prestige ranks unlocks a unique nameplate and lobby skin that surrounds your gamerpic. Reach level 100 at Prestige 10 to earn **Master Prestige**, with a diamond nameplate and an exclusive tank skin.
+- Keep a daily play streak to unlock more cosmetics: play for 7 consecutive days for a nameplate or 30 consecutive days for a vehicle skin. Seasonal challenges run all week, with bigger goals like winning 20 online matches and exclusive vehicle skins to earn. Holiday cosmetics rotate throughout the year, and you can optionally display a country flag next to your name in lobbies. Play before **January 1, 2027** to earn a special **Founder’s Thompson skin and nameplate**. Rewards are cosmetic and never equip automatically. 
 
-<h2 align="center">Controls, DLC, Accessibility, and Graphics</h2>
+<h2 align="center">Cosmetics, Custom Music, and Mod Support</h2>
 
-- Play with a compatible controller or use the keyboard and mouse to participate in firefights. Remap keyboard and mouse controls inspired by modern shooters in the game settings.
-- Prompts switch automatically between your current keybinds and **Xbox, PlayStation, or Nintendo Switch** button icons.
-- Bring your original Xbox 360 DLC, including the Collateral Damage Map Pack and Arnhem Mayhem, and experience all four additional multiplayer maps natively on PC.
-- Fine-tune the picture with full screen and windowed modes, FXAA, anisotropic filtering, VSync, variable refresh rate, resolutions up to 8K, and proper 60 FPS support.
-- Enable HDR in the game settings, with adjustable HDR brightness and automatic SDR fallback.
+- Drop compatible The Outfit mods into `DLC/Mods` and find them under **RexLiveless Guide → Games & Apps → Download Content**.
+- Preview and equip unlocked weapon skins, vehicle skins, and nameplates in the RexLiveless Guide’s **Cosmetics** menu. You can also choose an optional country flag for your lobby name. Turn off **Show Cosmetics** in **Game Settings** to restore the original look without losing your unlocks.
+- Bring your own soundtrack to The Outfit, from the menus to the battlefield. Drop WAV tracks into `Music`, or create one folder per playlist under `Music/Playlists`. Open **RexLiveless Guide → Settings → Custom Music** to pick a track, play a playlist, or shuffle. Custom music replaces the original soundtrack in menus and during sessions without turning off gameplay sounds. Choose **Off** to bring back the original soundtrack.
+
+<h2 align="center">Controls, Accessibility, VR, and Graphics</h2>
+
+- Play with a compatible controller or use keyboard and mouse. Remap keyboard controls inspired by modern shooters in **Game Settings**. 
+- Adjust additional controller options under **Controls** in either RecompLauncher or standalone **Game Settings**.
+- **Enhanced controller feedback** is on by default under **Controls** for supported **DualSense Adaptive Triggers** and **Xbox Impulse Triggers**, adding more immersion when firing your weapons. Plus, brand new **Haptic Feedback** has been implemented for modern controllers such as DualSense, Switch 2 Joy-Cons and Pro Controllers, as well the new Steam Controller.
+- On a compatible **DualShock 4** or **DualSense**, the light bar flashes red when you are low on health and stops flashing are back to a safe health level. 
+- Use the mouse to navigate every menu, click options, and confirm prompts. Button prompts adapt to your keyboard bindings or active supported controller in both the original menus and the **RexLiveless Guide**.
+- **Wii Remote and Nunchuk:** Use the Wii Remote and Nunchuk with a compatible IR sensor bar, point at menus using a tilting glove cursor and save your calibration between sessions. Navigate with the Nunchuk's **Thumbstick** or use the **D-Pad**. Fire away with **B** and aim using the Wii Remote's **IR sensor**. Press **Home** to open the **RexLiveless Guide**.
+- **GameCube and WaveBird:** Play with a wired GameCube controller or a wireless WaveBird through a compatible USB adapter. Menus and the **RexLiveless Guide** show GameCube button prompts.
+- **Adaptive controllers:** Play with the **Xbox Adaptive Controller** or **PlayStation Access controller**, with controller-specific prompts and support for custom mappings.
+- **VR virtual screen:** Play The Outfit on an optional virtual screen on Windows, with Linux/Steam Deck and compatible Android headsets covered as those ports become available. Supported Meta Quest, SteamVR, and other headset/runtime combinations use controller pointing and matching button prompts. Hand pinch and opt-in gaze selection are available for the menus where the headset and runtime support them.
+- Fine-tune the picture with full-screen or windowed mode, DirectX 12 or Vulkan rendering, standard FXAA, VSync, variable refresh rate, 60 FPS support, and render resolutions up to 8K. 
+- Enable **HDR output** in **Graphics** on a compatible display, with adjustable HDR reference white and SDR fallback.
 - Color-vision options include settings for deuteranopia, protanopia, and tritanopia. Mono audio and high contrast modes have been added as well.
 
 <h2 align="center">Miscellaneous Additions</h2>
 
-- See the message of the day on the main menu to stay up to date with the latest.
-- Check the **Active Matches** count above the message of the day. It includes waiting unranked, ranked, and co-op lobbies and games in progress.
-- Keep track of your local time with a small clock in the top-right corner of the screen. It follows your Windows 12- or 24-hour clock format.
-- Back up supported saves and settings with RecompLauncher Cloud Saves.
-- Install through RecompLauncher Easy Setup for the easiest flow while Copy Verification checks that your The Outfit game file is compatible, or install via the standalone option.
-
-<h2 align="center">Original Xbox 360 DLC</h2>
-
-The original Xbox 360 release of The Outfit had two downloadable map packs:
-
-- Arnhem Mayhem
-- Collateral Damage Map Pack
-
-These DLC packs are optional and are not included with the recompilation. If you have a lawfully acquired copy of a DLC pack, you can add it to the DLC folder in order for it to appear in-game. No DLC is required to play the base game.
-
-- **RecompLauncher:** Open The Outfit’s game settings and click **Open DLC Folder**.
-- **Standalone on Windows:** Open **The Outfit Settings.cmd** from your install folder and use **Open DLC Folder**.
-
-Be sure to check the appropriate in-game menu or multiplayer map selection to see whether the DLC content was detected.
+- See the live or upcoming weekend challenge, the message of the day, and project credits on the main menu.
+- Check the **Active Matches** count above the message of the day. It includes waiting lobbies and sessions in progress.
+- Catch **The Outfit Daily**, the scrolling ticker at the top of the main menu, for facts about The Outfit and Relic Entertainment's history.
+- Track your progress in the current seasonal challenge and any active weekend challenge right from the main menu.
+- Check the local clock and FPS counter in the top-right corner. The FPS counter is on by default. Turn it off under **RexLiveless Guide → Settings → Game Settings → Show FPS Counter**.
+- Back up supported saves and settings with **RecompLauncher Cloud Saves**. This backs up supported data and is separate from cross-saves between platforms.
+- Install through **RecompLauncher Easy Setup** for the easiest setup. **Copy Verification** checks that your The Outfit game files are compatible. You can also use the standalone installer.
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -67,7 +76,7 @@ Be sure to check the appropriate in-game menu or multiplayer map selection to se
 </p>
 
 <p align="center">
-  <strong>Windows:</strong> 2 GB if the build tools are already installed; 20 GB if setup needs to install Visual Studio Build Tools and the Windows SDK.
+  <strong>Windows:</strong> Allow x GB of free space if the build tools are already installed, or x GB if setup needs to install Visual Studio Build Tools and the Windows SDK. Allow another x if you keep your The Outfit game file and Title Update #1 on the same drive.
 </p>
 
 <p align="center">
@@ -75,31 +84,31 @@ Be sure to check the appropriate in-game menu or multiplayer map selection to se
 </p>
 
 <p align="center">
-  Your own legally acquired Xbox 360 copy of The Outfit and the Title Update #2 file.
+  Your own legally acquired Xbox 360 The Outfit game file (<code>.stfs</code>) and the Title Update #1 file.
 </p>
 
 <p align="center">
   <strong>Windows:</strong> RecompLauncher (recommended) or the standalone ZIP from the Releases section.
 </p>
 
-<p align="center"><em>Support for macOS, iOS, and Roku is not planned. I'm focusing on platforms that give players more freedom to build, install, and run The Outfit on their own terms, not platforms that restrict your technical freedoms.</em></p>
+<p align="center"><em>This beta is available on Windows only.</em></p>
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 <h1 align="center">Recommended Installation via RecompLauncher</h1>
 
 <p align="center">
-Install via RecompLauncher's Catalog via Easy Setup. Just search for The Outfit (Xbox 360) in the Catalog, click Install, then click Easy Setup, then select the game file and the update file from your local folder. The build process will automatically download and install any missing tools on your local machine (CMake, Ninja, LLVM/Clang, C++ Tools, SDK, etc.) so you do not have to! Once that is done, any of my recompilation projects in the future will install even quicker on your machine! Done!
+Search for <strong>The Outfit (Xbox 360)</strong> in the RecompLauncher catalog. Select <strong>Install → Easy Setup</strong>, then choose your The Outfit Xbox 360 game file and Title Update #1. Setup reuses compatible build tools already installed and can download missing tools as needed. The first build may take several minutes.
 </p>
 
-<p align="center"><a href="https://recomplauncher.com/game/the-outfit-xbox-360-recompilation"><strong>View The Outfit on RecompLauncher</strong></a></p>
+<p align="center"><a href="https://recomplauncher.com/game/The-Outfit-xbox-360-recompilation"><strong>View The Outfit on RecompLauncher</strong></a></p>
 
 -------------------
 
 <p align="center"><strong>Standalone Installation for Windows:</strong></p>
 
 <p align="center">
-If you want to play without RecompLauncher, download the latest Windows ZIP from Releases and extract it. Open the extracted folder, double-click <code>Start The Outfit.cmd</code>, and select your own Xbox 360 The Outfit game file and Title Update #2. If any required build tools are missing, setup will ask whether to install them. Once The Outfit finishes building, click <strong>OK</strong> to play. For future sessions, use the <strong>The Outfit (2006)</strong> desktop shortcut that setup creates, or double-click <code>Start The Outfit.cmd</code> again. Both launch The Outfit and handle standalone updates. Keep the extracted folder in place so the shortcut can find it. To edit the game settings for a standalone install, run <code>The Outfit Settings.cmd</code> from your install folder or click the desktop shortcut the install created for you. You should have two desktop shortcuts ready to go: one for the game, one for the settings. <code>Windows.Licensing.zip</code> isn’t needed to install or play.
+Download and extract the Windows ZIP from Releases. Double-click <code>Start The Outfit.cmd</code>, then select your The Outfit Xbox 360 game file and Title Update #1. Review any prompts to install missing build tools. After setup, launch the game from the <strong>The Outfit (2006)</strong> desktop shortcut or by running <code>Start The Outfit.cmd</code> again. Standalone checks for updates in the background and keeps your saves and settings. Keep the extracted folder in place for the shortcuts. To change settings without rebuilding, close the game and open the <strong>The Outfit Settings</strong> shortcut or <code>The Outfit Settings.cmd</code>. <code>Windows.Licensing.zip</code> isn’t needed to install or play.
 </p>
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -111,7 +120,7 @@ If you want to play without RecompLauncher, download the latest Windows ZIP from
 </p>
 
 <p align="center">
-  <strong>Standalone on Windows:</strong> Paste <code>%LOCALAPPDATA%\The-Outfit-Recomp-version\bin\logs</code> into File Explorer, replacing <code>version</code> with the version you originally installed, for example, <code>1.3.2</code>. Attach the newest <code>the_outfit*.log</code>. If The Outfit installed a standalone update, look in <code>.standalone-updates</code> under that same install folder, then open the newest installed version’s <code>prepared\bin\logs</code> folder. For update failures, attach <code>update.log</code> from <code>.standalone-updates</code>.
+  <strong>Standalone on Windows:</strong> Open <code>%LOCALAPPDATA%\TheOutfit-Recomp\logs</code> and attach the newest <code>the_outfit*.log</code>. For a setup failure, attach the newest log in <code>%LOCALAPPDATA%\TheOutfit-Recomp\setup-logs</code>. For a standalone update failure, attach <code>%LOCALAPPDATA%\TheOutfit-Recomp\updates\update.log</code>.
 </p>
 
 <p align="center">
@@ -125,11 +134,11 @@ If you encounter any issues or bugs, please raise an issue on the Issues tab wit
 <p align="center"><strong>LEGAL NOTICE</strong></p>
 
 <p align="center">
-This is an independent, noncommercial, fan-made research project created with the help of Codex AI tools. It is not affiliated with or endorsed by Microsoft Corporation, Xbox, THQ Nordic, or Relic Entertainment, and it is not endorsed by the ReXGlue, RexLiveless, or RecompLauncher teams. This independent fan project is not affiliated with or endorsed by the developers or maintainers of the third-party tools it uses, including CMake, Ninja, LLVM/Clang, FFmpeg, Python, Microsoft’s Visual Studio Build Tools and Windows SDK, and any other third-party build tools used by the project. All trademarks are property of their respective owners. See <code>Windows.Licensing.zip</code> for details regarding licensing for Windows-related dependencies.
+This is an independent, noncommercial, fan-made research project created with the help of Codex AI tools. It is not affiliated with or endorsed by Microsoft Corporation, Xbox, THQ, or Relic Entertainment, and it is not endorsed by the ReXGlue, RexLiveless, or RecompLauncher teams. This independent fan project is not affiliated with or endorsed by the developers or maintainers of the third-party tools it uses, including CMake, Ninja, LLVM/Clang, FFmpeg, Python, Microsoft’s Visual Studio Build Tools and Windows SDK, and any other third-party build tools used by the project. All trademarks are property of their respective owners. See <code>Windows.Licensing.zip</code> for details regarding licensing for Windows-related dependencies.
 </p>
 
 <p align="center">
-This project does not distribute proprietary The Outfit game files, updates, code, or DLC. You must provide your own lawfully acquired copy of The Outfit for Xbox 360, the required Title Update #2 file, and any DLC you wish to use. Do not redistribute proprietary The Outfit content unless you have permission from the applicable rights holder or are otherwise permitted by law. This project is available free of charge and does not accept donations or sponsorships.
+This project does not distribute proprietary The Outfit game files, updates, code, or DLC. You must provide your own lawfully acquired copy of The Outfit for Xbox 360 and the required Title Update #1 file. Do not redistribute proprietary The Outfit content unless you have permission from the applicable rights holder or are otherwise permitted by law. This project is available free of charge and does not accept donations or sponsorships.
 </p>
 
 <p align="center">
@@ -139,8 +148,8 @@ This project does not connect to Xbox Live. Certain online features rely on serv
 ---
 
 <p align="center"><strong>Check out my other recompilation projects!</strong></p>
-<p align="center">- https://github.com/BlashtedPC/Uno-2006-Xbox-360-Recompilation</p>
-<p align="center">- https://github.com/BlashtedPC/Full-Auto-Xbox-360-Recompilation</p>
-<p align="center">- https://github.com/BlashtedPC/Call-of-Duty-3-Xbox-360-Recompilation</p>
-<p align="center">- https://github.com/BlashtedPC/Tom-Clancys-Ghost-Recon-Advanced-Warfighter-Xbox-360-Recompilation</p>
 <p align="center">- https://github.com/BlashtedPC/Heavy-Weapon-Xbox-360-Recompilation</p>
+<p align="center">- https://github.com/BlashtedPC/Call-of-Duty-3-Xbox-360-Recompilation</p>
+<p align="center">- https://github.com/BlashtedPC/Uno-2006-Xbox-360-Recompilation</p>
+<p align="center">- https://github.com/BlashtedPC/Tom-Clancys-Ghost-Recon-Advanced-Warfighter-Xbox-360-Recompilation</p>
+<p align="center">- https://github.com/BlashtedPC/Full-Auto-Xbox-360-Recompilation</p>
