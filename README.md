@@ -98,7 +98,7 @@ These map expansions are optional and aren’t included with the recompilation. 
 </p>
 
 <p align="center">
-  Your own legally acquired Xbox 360 The Outfit game file (<code>.stfs</code>) and the Title Update #1 file.
+  Your own legally acquired Xbox 360 The Outfit game file (<code>.iso</code>) or (<code>.svod</code>) and the Title Update #1 file.
 </p>
 
 <p align="center">
@@ -112,7 +112,7 @@ These map expansions are optional and aren’t included with the recompilation. 
 <h1 align="center">Recommended Installation via RecompLauncher</h1>
 
 <p align="center">
-Search for <strong>The Outfit (Xbox 360)</strong> in the RecompLauncher catalog. Select <strong>Install → Easy Setup</strong>, then choose your The Outfit Xbox 360 game file and Title Update #1. Setup reuses compatible build tools already installed and can download missing tools as needed. The first build may take several minutes.
+Search for <strong>The Outfit (Xbox 360)</strong> in the RecompLauncher catalog. Select <strong>Install → Easy Setup</strong>, then choose your The Outfit Xbox 360 (<code>.iso</code>) or (<code>.svod</code>) and Title Update #1. Setup reuses compatible build tools already installed and can download missing tools as needed. The first build may take several minutes.
 </p>
 
 <p align="center"><a href="https://recomplauncher.com/game/The-Outfit-xbox-360-recompilation"><strong>View The Outfit on RecompLauncher</strong></a></p>
