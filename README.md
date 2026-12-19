@@ -28,9 +28,9 @@
 - Reach level 100 to automatically advance to the next Prestige and start back at level 1 without losing any unlocks. Each of the 10 Prestige ranks unlocks a unique nameplate and lobby skin that surrounds your gamerpic. Reach level 100 at Prestige 10 to earn **Master Prestige**, with a diamond nameplate and an exclusive tank skin.
 - Keep a daily play streak to unlock more cosmetics: play for 7 consecutive days for a nameplate or 30 consecutive days for a vehicle skin. Seasonal challenges run all week, with bigger goals like winning 20 online matches and exclusive vehicle skins to earn. Holiday cosmetics rotate throughout the year, and you can optionally display a country flag next to your name in lobbies. Play before **January 1, 2027** to earn a special **Founder’s Thompson skin and nameplate**. Rewards are cosmetic and never equip automatically. 
 
-<h2 align="center">Cosmetics, Custom Music, and Mod Support</h2>
+<h2 align="center">DLC, Cosmetics, Custom Music, and Mod Support</h2>
 
-- Drop compatible The Outfit mods into `DLC/Mods` and find them under **RexLiveless Guide → Games & Apps → Download Content**.
+- Drop compatible The Outfit DLC and mods into `DLC/Mods` and find them under **RexLiveless Guide → Games & Apps → Download Content** or via the in-game **Download Content** menu.
 - Preview and equip unlocked weapon skins, vehicle skins, and nameplates in the RexLiveless Guide’s **Cosmetics** menu. You can also choose an optional country flag for your lobby name. Turn off **Show Cosmetics** in **Game Settings** to restore the original look without losing your unlocks.
 - Bring your own soundtrack to The Outfit, from the menus to the battlefield. Drop WAV tracks into `Music`, or create one folder per playlist under `Music/Playlists`. Open **RexLiveless Guide → Settings → Custom Music** to pick a track, play a playlist, or shuffle. Custom music replaces the original soundtrack in menus and during sessions without turning off gameplay sounds. Choose **Off** to bring back the original soundtrack.
 
@@ -58,6 +58,20 @@
 - Check the local clock and FPS counter in the top-right corner. The FPS counter is on by default. Turn it off under **RexLiveless Guide → Settings → Game Settings → Show FPS Counter**.
 - Back up supported saves and settings with **RecompLauncher Cloud Saves**. This backs up supported data and is separate from cross-saves between platforms.
 - Install through **RecompLauncher Easy Setup** for the easiest setup. **Copy Verification** checks that your The Outfit game files are compatible. You can also use the standalone installer.
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+<h2 align="center">Official Xbox 360 DLC</h2>
+
+The original Xbox 360 release of The Outfit had two downloadable map expansions:
+
+- Arnhem Mayhem Free Map
+- Collateral Damage Map Pack (including The Bleak Mile, Eagle's Nest, & The Luftwaffe Finale maps)
+
+These map expansions are optional and aren’t included with the recompilation. If you have a lawfully acquired copy of a DLC, add its files to your DLC/Mods folder. Open The Outfit’s in-game **Download Content** menu to check that the DLC was detected. No DLC is required to play the base game.
+
+- RecompLauncher: Open The Outfit’s game settings and click Open DLC/Mods Folder.
+- Standalone on Windows: Add the files to <code>C:\Users\yourusername\Documents\the_outfit\DLC/Mods</code>.
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
