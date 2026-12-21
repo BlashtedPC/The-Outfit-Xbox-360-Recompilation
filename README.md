@@ -18,12 +18,12 @@
 
 - The **RexLiveless Guide** brings back customizable profiles and gamerpics, friends lists, messaging, notifications, game invites, auto sign-in, and customizable Guide themes. Open **Friends** and **Achievements** directly from The Outfit’s menus or via the Guide. Press the tilde key (`~`) or your controller’s **Guide** button to open the **RexLiveless Guide**. You can change the keyboard shortcut in **Keyboard & Mouse → RexLiveless Guide**.
 - Fight your way through Campaign mode solo or bring a friend for some couch co-op, or take the fight online with up to 8 players across modes like Deathmatch, Strategic Victory, and Destructive Mode. Find a match or host your own lobby through RexLiveless.
-- Compare scores with friends and see where you rank on the worldwide leaderboards through RexLiveless and RecompLauncher integration (if used).
+- Compare scores with friends and see where you rank on the worldwide leaderboards through RexLiveless and RecompLauncher integration.
 - Revisit players from your online matches under **Social → Recent Players**. Open **Games & Apps → Progression** to see your online level, campaign record, achievement progress, and battlefield stats.
-- Unlock the original The Outfit achievements through RexLiveless and RecompLauncher (if used).
+- Unlock the original The Outfit achievements through RexLiveless and RecompLauncher.
 - **Cross-platform play and cross-saves:** Play with friends across compatible platforms and pick up your save on another supported device.
-- **Streaming and social:** Streamer Mode hides private messages, invites, and lobby details. The OBS overlay shows public match information only. 
-- Opt in to **Discord Rich Presence** to show whether you’re fighting through the campaign, playing co-op, or battling it out online. **Join Game** is also opt-in and lets friends join eligible lobbies the host chooses to share.
+- **Streamer Mode** hides private messages, invites, and lobby details. The OBS overlay shows public match information only. 
+- **Discord Rich Presence** and **Join Game** are on by default. Show when you’re fighting through the campaign, playing co-op, or battling it out online. Friends can join eligible public lobbies from Discord. Either feature can be turned off in Game Settings.
 - Take on optional rotating challenges **Friday, Saturday, and Sunday, from 6 p.m. to midnight local time**. Check the right side of the main menu to see what’s live or coming up next. Finish campaign missions again on harder difficulty, dominate the battlefield online by winning matches, or reach a killstreak to earn custom skins, nameplates, and lobby frames.
 - Progress from level 1 to 100 and show off your level next to your name in lobbies.
 - Reach level 100 to automatically advance to the next Prestige and start back at level 1 without losing any unlocks. Each of the 10 Prestige ranks unlocks a unique nameplate and lobby skin that surrounds your gamerpic. Reach level 100 at Prestige 10 to earn **Master Prestige**, with a diamond nameplate and an exclusive tank skin.
