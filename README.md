@@ -22,7 +22,7 @@
 - Revisit players from your online matches under **Social → Recent Players**. Open **Games & Apps → Progression** to see your online level, campaign record, achievement progress, and battlefield stats.
 - Unlock the original The Outfit achievements through RexLiveless and RecompLauncher (if used).
 - **Cross-platform play and cross-saves:** Play with friends across compatible platforms and pick up your save on another supported device.
-- **Streaming and social:** Streamer Mode hides private messages, invites, and lobby details. The OBS overlay shows public match information only. Discord Rich Presence and Join Game are opt-in. In private, unranked lobbies, let Twitch or YouTube viewers vote on the next map or game mode, with the host making the final call.
+- **Streaming and social:** Streamer Mode hides private messages, invites, and lobby details. The OBS overlay shows public match information only. Discord Rich Presence and Join Game are opt-in.
 - Take on optional rotating challenges **Friday, Saturday, and Sunday, from 6 p.m. to midnight local time**. Check the right side of the main menu to see what’s live or coming up next. Finish campaign missions again on harder difficulty, dominate the battlefield online by winning matches, or reach a killstreak to earn custom skins, nameplates, and lobby frames.
 - Progress from level 1 to 100 and show off your level next to your name in lobbies.
 - Reach level 100 to automatically advance to the next Prestige and start back at level 1 without losing any unlocks. Each of the 10 Prestige ranks unlocks a unique nameplate and lobby skin that surrounds your gamerpic. Reach level 100 at Prestige 10 to earn **Master Prestige**, with a diamond nameplate and an exclusive tank skin.
