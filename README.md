@@ -168,3 +168,4 @@ This project does not connect to Xbox Live. Certain online features rely on serv
 <p align="center">- https://github.com/BlashtedPC/Uno-2006-Xbox-360-Recompilation</p>
 <p align="center">- https://github.com/BlashtedPC/Tom-Clancys-Ghost-Recon-Advanced-Warfighter-Xbox-360-Recompilation</p>
 <p align="center">- https://github.com/BlashtedPC/Full-Auto-Xbox-360-Recompilation</p>
+<p align="center">- https://github.com/BlashtedPC/Tom-Clancys-H.A.W.X-Xbox-360-Recompilation</p>
