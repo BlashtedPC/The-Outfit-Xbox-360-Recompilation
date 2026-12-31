@@ -10,7 +10,7 @@
   Originally developed by Relic Entertainment, the Xbox 360 tactical action classic The Outfit (2006) returns as a native PC experience.
 </p>
 
-<p align="center"><strong>DISCLAIMER: This is a beta release for Windows only. Linux and Android will arrive in the future. You may encounter bugs, crashes, and performance issues, including frame rate drops during sessions. Some listed features may be absent or not fully functional depending on the beta build.</strong></p>
+<p align="center"><strong>DISCLAIMER: This is a beta release for Windows only. Linux will arrive in the future. You may encounter bugs, crashes, and performance issues, including frame rate drops during sessions. Some listed features may be absent or not fully functional depending on the beta build.</strong></p>
 
 ---
 
@@ -45,7 +45,7 @@
 - **Wii Remote and Nunchuk:** Use the Wii Remote and Nunchuk with a compatible IR sensor bar, point at menus using a tilting glove cursor and save your calibration between sessions. Navigate with the Nunchuk's **Thumbstick** or use the **D-Pad**. Fire away with **B** and aim using the Wii Remote's **IR sensor**. Press **Home** to open the **RexLiveless Guide**.
 - **GameCube and WaveBird:** Play with a wired GameCube controller or a wireless WaveBird through a compatible USB adapter. Menus and the **RexLiveless Guide** show GameCube button prompts.
 - **Adaptive controllers:** Play with the **Xbox Adaptive Controller** or **PlayStation Access controller**, with controller-specific prompts and support for custom mappings.
-- **VR virtual screen:** Play The Outfit on an optional virtual screen on Windows, with Linux/Steam Deck and compatible Android headsets covered as those ports become available. Supported Meta Quest, SteamVR, and other headset/runtime combinations use controller pointing and matching button prompts. Hand pinch and opt-in gaze selection are available for the menus where the headset and runtime support them.
+- **VR virtual screen:** Play The Outfit on an optional virtual screen on Windows, with Linux/Steam Deck covered as that port becomes available. Supported Meta Quest, SteamVR, and other headset/runtime combinations use controller pointing and matching button prompts. Hand pinch and opt-in gaze selection are available for the menus where the headset and runtime support them.
 - Fine-tune the picture with full-screen or windowed mode, DirectX 12 or Vulkan rendering, standard FXAA, VSync, variable refresh rate, 60 FPS support, and render resolutions up to 8K. 
 - Enable **HDR output** in **Graphics** on a compatible display, with adjustable HDR reference white and SDR fallback.
 - Color-vision options include settings for deuteranopia, protanopia, and tritanopia. Mono audio and high contrast modes have been added as well.
