@@ -1,4 +1,4 @@
-<h1 align="center">The Outfit (2006) Xbox 360 Recompilation (Beta)</h1>
+<h1 align="center">The Outfit (2006) Xbox 360 Recompilation</h1>
 
 <p align="center">
 <img src="https://github.com/BlashtedPC/The-Outfit-Xbox-360-Recompilation/blob/main/The%20Outfit%20Title%20Image.jpg" alt="The Outfit Title Image" width="200">
@@ -10,7 +10,7 @@
   Originally developed by Relic Entertainment, the Xbox 360 tactical action classic The Outfit (2006) returns as a native PC experience.
 </p>
 
-<p align="center"><strong>DISCLAIMER: This is a beta release for Windows only. Linux will arrive in the future. You may encounter bugs, crashes, and performance issues, including frame rate drops during sessions. Some listed features may be absent or not fully functional depending on the beta build.</strong></p>
+<p align="center"><strong>DISCLAIMER: This project is in development and there is no release yet. The first release will be for Windows only; Linux will arrive in the future. The lists below describe what is planned for release, so some features may be absent or not fully functional yet.</strong></p>
 
 ---
 
@@ -46,6 +46,8 @@
 - **GameCube and WaveBird:** Play with a wired GameCube controller or a wireless WaveBird through a compatible USB adapter. Menus and the **RexLiveless Guide** show GameCube button prompts.
 - **Adaptive controllers:** Play with the **Xbox Adaptive Controller** or **PlayStation Access controller**, with controller-specific prompts and support for custom mappings.
 - **VR virtual screen:** Play The Outfit on an optional virtual screen on Windows, with Linux/Steam Deck covered as that port becomes available. Supported Meta Quest, SteamVR, and other headset/runtime combinations use controller pointing and matching button prompts. Hand pinch and opt-in gaze selection are available for the menus where the headset and runtime support them.
+- Tune your aim: aim assist choices (original, weapon assist only, lock-on only or off), raw mouse input, separate mouse and controller sensitivities (also while zoomed), optional mouse acceleration and smoothing, response curves, trigger deadzones, hold or press for zoom and crouch, vibration strength and optional gyro aiming. Every default plays like the original. Mouse players get no aim assist in online or System Link matches.
+- Skip the intro videos (off by default), pick your monitor, and choose borderless or exclusive full screen. In single player, the game pauses itself when you switch to another window.
 - Fine-tune the picture with full-screen or windowed mode, DirectX 12 or Vulkan rendering, standard FXAA, VSync, variable refresh rate, 60 FPS support, and render resolutions up to 8K. 
 - Enable **HDR output** in **Graphics** on a compatible display, with adjustable HDR reference white and SDR fallback.
 - Color-vision options include settings for deuteranopia, protanopia, and tritanopia. Mono audio and high contrast modes have been added as well.
@@ -91,7 +93,7 @@ These map expansions are optional and aren’t included with the recompilation. 
 </p>
 
 <p align="center">
-  <strong>Windows:</strong> Allow x GB of free space if the build tools are already installed, or x GB if setup needs to install Visual Studio Build Tools and the Windows SDK. Allow another x if you keep your The Outfit game file and Title Update #1 on the same drive.
+  <strong>Windows:</strong> Allow x GB of free space if the build tools are already installed, or x GB if setup needs to install Visual Studio Build Tools and the Windows SDK. Allow another x if you keep your The Outfit game file and Title Update 2 on the same drive.
 </p>
 
 <p align="center">
@@ -99,21 +101,21 @@ These map expansions are optional and aren’t included with the recompilation. 
 </p>
 
 <p align="center">
-  Your own legally acquired Xbox 360 The Outfit game file (<code>.iso</code>) or (<code>.svod</code>) and the Title Update #1 file.
+  Your own legally acquired Xbox 360 The Outfit game file (<code>.iso</code>) or (<code>.svod</code>) and the Title Update 2 file.
 </p>
 
 <p align="center">
   <strong>Windows:</strong> RecompLauncher (recommended) or the standalone ZIP from the Releases section.
 </p>
 
-<p align="center"><em>This beta is available on Windows only.</em></p>
+<p align="center"><em>The first release will be for Windows only.</em></p>
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 <h1 align="center">Recommended Installation via RecompLauncher</h1>
 
 <p align="center">
-Search for <strong>The Outfit (Xbox 360)</strong> in the RecompLauncher catalog. Select <strong>Install → Easy Setup</strong>, then choose your The Outfit Xbox 360 (<code>.iso</code>) or (<code>.svod</code>) and Title Update #1. Setup reuses compatible build tools already installed and can download missing tools as needed. The first build may take several minutes.
+Search for <strong>The Outfit (Xbox 360)</strong> in the RecompLauncher catalog. Select <strong>Install → Easy Setup</strong>, then choose your The Outfit Xbox 360 (<code>.iso</code>) or (<code>.svod</code>) and Title Update 2. Setup reuses compatible build tools already installed and can download missing tools as needed. The first build may take a couple minutes.
 </p>
 
 <p align="center"><a href="https://recomplauncher.com/game/The-Outfit-xbox-360-recompilation"><strong>View The Outfit on RecompLauncher</strong></a></p>
@@ -123,7 +125,7 @@ Search for <strong>The Outfit (Xbox 360)</strong> in the RecompLauncher catalog.
 <p align="center"><strong>Standalone Installation for Windows:</strong></p>
 
 <p align="center">
-Download and extract the Windows ZIP from Releases. Double-click <code>Start The Outfit.cmd</code>, then select your The Outfit Xbox 360 (<code>.iso</code>) or (<code>.svod</code>) and Title Update #1. Review any prompts to install missing build tools. After setup, launch the game from the <strong>The Outfit (2006)</strong> desktop shortcut or by running <code>Start The Outfit.cmd</code> again. Standalone checks for updates in the background and keeps your saves and settings. Keep the extracted folder in place for the shortcuts. To change settings without rebuilding, close the game and open the <strong>The Outfit Settings</strong> shortcut or <code>The Outfit Settings.cmd</code>. <code>Windows.Licensing.zip</code> isn’t needed to install or play.
+Download and extract the Windows ZIP from Releases. Double-click <code>Start The Outfit.cmd</code>, then select your The Outfit Xbox 360 (<code>.iso</code>) or (<code>.svod</code>) and Title Update 2. Review any prompts to install missing build tools. After setup, launch the game from the <strong>The Outfit (2006)</strong> desktop shortcut or by running <code>Start The Outfit.cmd</code> again. Standalone checks for updates in the background and keeps your saves and settings. Keep the extracted folder in place for the shortcuts. To change settings without rebuilding, close the game and open the <strong>The Outfit Settings</strong> shortcut or <code>The Outfit Settings.cmd</code>. <code>Windows.Licensing.zip</code> isn’t needed to install or play.
 </p>
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -153,11 +155,15 @@ This is an independent, noncommercial, fan-made research project created with th
 </p>
 
 <p align="center">
-This project does not distribute proprietary The Outfit game files, updates, code, or DLC. You must provide your own lawfully acquired copy of The Outfit for Xbox 360 and the required Title Update #1 file. Do not redistribute proprietary The Outfit content unless you have permission from the applicable rights holder or are otherwise permitted by law. This project is available free of charge and does not accept donations or sponsorships.
+This project does not distribute proprietary The Outfit game files, updates, code, or DLC. You must provide your own lawfully acquired copy of The Outfit for Xbox 360 and the required Title Update 2 file. Do not redistribute proprietary The Outfit content unless you have permission from the applicable rights holder or are otherwise permitted by law. This project is available free of charge and does not accept donations or sponsorships.
 </p>
 
 <p align="center">
 This project does not connect to Xbox Live. Certain online features rely on services independently operated by the RexLiveless project. Use of these services is optional and at your own risk. This project is provided “as is,” without warranty. By using it, you acknowledge that you do so at your own risk. To the extent permitted by applicable law, the project creator is not liable for any loss, damage, or harm arising from its use.
+</p>
+
+<p align="center">
+The RexLiveless Guide is an original recreation inspired by the Xbox 360 Guide. Nothing in it was extracted from Microsoft's software. Some of its artwork and its font come from other creators, who are credited in the project's notices. Xbox, Xbox 360 and related names and designs belong to Microsoft, and no ownership of them is claimed.
 </p>
 
 ---

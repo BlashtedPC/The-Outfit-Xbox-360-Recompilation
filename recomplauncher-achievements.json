@@ -1,0 +1,258 @@
+{
+  "size": 9056256,
+  "modified": 1798367277,
+  "sha256": "1bd7c232574681d51865c40383581f4157592991998bc6ce085e24ce38325654",
+  "table": {
+    "title_id": "545107D2",
+    "achievements": [
+      {
+        "id": 6,
+        "title": "Combat Aid",
+        "description": "Awarded for aiding fellow paratroopers in combat.",
+        "gamerscore": 10
+      },
+      {
+        "id": 7,
+        "title": "Air Defense",
+        "description": "Awarded for valor in ground to air combat.",
+        "gamerscore": 15
+      },
+      {
+        "id": 8,
+        "title": "Troop Car Destroyed",
+        "description": "Awarded for quick action and reflexes under pressure.",
+        "gamerscore": 15
+      },
+      {
+        "id": 9,
+        "title": "Searchlights Destroyed",
+        "description": "Awarded for eliminating the enemy's night time advantage.",
+        "gamerscore": 10
+      },
+      {
+        "id": 10,
+        "title": "Convoy Ambush",
+        "description": "Awarded for crippling enemy actions beyond all expectations.",
+        "gamerscore": 20
+      },
+      {
+        "id": 11,
+        "title": "Propaganda Destroyed",
+        "description": "Awarded for purging Nazi imagery from the landscape of France.",
+        "gamerscore": 15
+      },
+      {
+        "id": 12,
+        "title": "Tank Crew Rescue",
+        "description": "Awarded for rescuing a stranded Allied Tank crew.",
+        "gamerscore": 15
+      },
+      {
+        "id": 13,
+        "title": "Reinforcement Rescue",
+        "description": "Awarded for successfully defending Allied reinforcements.",
+        "gamerscore": 20
+      },
+      {
+        "id": 14,
+        "title": "Allied Rescue",
+        "description": "Awarded for rescuing fellow soldiers in spite of personal danger.",
+        "gamerscore": 15
+      },
+      {
+        "id": 15,
+        "title": "Panther Tank Capture",
+        "description": "Awarded for capturing enemy technology.",
+        "gamerscore": 20
+      },
+      {
+        "id": 16,
+        "title": "Submarine Destruction",
+        "description": "Awarded for strategic destruction of enemy assets.",
+        "gamerscore": 20
+      },
+      {
+        "id": 17,
+        "title": "Transport Ship Destruction",
+        "description": "Awarded for quick thinking in destruction of enemy war supplies.",
+        "gamerscore": 20
+      },
+      {
+        "id": 18,
+        "title": "Prisoner of War Savior",
+        "description": "Awarded for saving Werhmacht allies from SS firing squads.",
+        "gamerscore": 25
+      },
+      {
+        "id": 19,
+        "title": "Train Destroyed",
+        "description": "Awarded for destroying strategic enemy assets.",
+        "gamerscore": 25
+      },
+      {
+        "id": 20,
+        "title": "Allied Savior",
+        "description": "Awarded for aiding Allied soldiers in battle.",
+        "gamerscore": 20
+      },
+      {
+        "id": 21,
+        "title": "Fuel Depot Destroyed",
+        "description": "Awarded for destroying strategic enemy assets.",
+        "gamerscore": 20
+      },
+      {
+        "id": 22,
+        "title": "Howizter Defense",
+        "description": "Awarded for completely securing strategic locations from the Nazis.",
+        "gamerscore": 20
+      },
+      {
+        "id": 23,
+        "title": "Tank Column Destroyed",
+        "description": "Awarded for destruction of important enemy assets.",
+        "gamerscore": 20
+      },
+      {
+        "id": 24,
+        "title": "V1 Rockets Destroyed",
+        "description": "Awarded for destruction of enemy air assets.",
+        "gamerscore": 20
+      },
+      {
+        "id": 25,
+        "title": "Prototype Jet Destroyed",
+        "description": "Awarded for impeding enemy research of war technology.",
+        "gamerscore": 25
+      },
+      {
+        "id": 26,
+        "title": "Bunker Defense",
+        "description": "Awarded for protecting friendly forces from superior enemy numbers.",
+        "gamerscore": 25
+      },
+      {
+        "id": 27,
+        "title": "AA Guns Destroyed",
+        "description": "Awarded for going beyond the call of duty in destruction.",
+        "gamerscore": 20
+      },
+      {
+        "id": 28,
+        "title": "Airfield Saved",
+        "description": "Awarded for quick action in preserving a key airfield.",
+        "gamerscore": 25
+      },
+      {
+        "id": 29,
+        "title": "Radar Tower Destroyed",
+        "description": "Awarded for destruction of enemy communications equipment.",
+        "gamerscore": 20
+      },
+      {
+        "id": 30,
+        "title": "Game Completion Award",
+        "description": "Awarded for victory over evil in France!",
+        "gamerscore": 30
+      },
+      {
+        "id": 31,
+        "title": "Wounded in Action",
+        "description": "Awarded for an average lifetime shorter than 30 seconds in Ranked Quick Match games.",
+        "gamerscore": 20
+      },
+      {
+        "id": 32,
+        "title": "Master of Capturing",
+        "description": "Awarded for capturing more than 10 objectives in a single Ranked Quick Match game.",
+        "gamerscore": 20
+      },
+      {
+        "id": 33,
+        "title": "Great Score",
+        "description": "Awarded for achieving a score greater than 350 in a single Ranked Quick Match game.",
+        "gamerscore": 30
+      },
+      {
+        "id": 34,
+        "title": "Lightning Victory",
+        "description": "Awarded for achieving victory in less than two minutes in any Ranked Quick Match game.",
+        "gamerscore": 30
+      },
+      {
+        "id": 35,
+        "title": "Prisoner of War Medal",
+        "description": "Awarded when your total number of losses exceeds 200 in Ranked Quick Match games.",
+        "gamerscore": 20
+      },
+      {
+        "id": 36,
+        "title": "Victories Keep Piling Up",
+        "description": "Awarded for winning 500 Ranked Quick Match games.",
+        "gamerscore": 75
+      },
+      {
+        "id": 37,
+        "title": "Persistence Counts",
+        "description": "Awarded for dying 1000 times in Ranked Quick Match games.",
+        "gamerscore": 20
+      },
+      {
+        "id": 38,
+        "title": "Infantry Killer",
+        "description": "Awarded for 1000 infantry kills in Ranked Quick Match games.",
+        "gamerscore": 25
+      },
+      {
+        "id": 39,
+        "title": "Vehicle Killer",
+        "description": "Awarded for 200 vehicle kills in Ranked Quick Match games.",
+        "gamerscore": 25
+      },
+      {
+        "id": 40,
+        "title": "Emplacement Killer",
+        "description": "Awarded for 250 emplacement kills in Ranked Quick Match games.",
+        "gamerscore": 25
+      },
+      {
+        "id": 41,
+        "title": "Great Shooting",
+        "description": "Awarded for accuracy greater than 40% in a single Ranked Quick Match game.",
+        "gamerscore": 25
+      },
+      {
+        "id": 42,
+        "title": "Marksman",
+        "description": "Awarded for accuracy greater than 25% over your Ranked Quick Match game career.",
+        "gamerscore": 50
+      },
+      {
+        "id": 43,
+        "title": "Feared",
+        "description": "Awarded for more than 20 enemy player kills in a single Ranked Quick Match game.",
+        "gamerscore": 25
+      },
+      {
+        "id": 44,
+        "title": "Clear Winner",
+        "description": "Awarded for victories totaling 1000 Command Points in Ranked Quick Match games.",
+        "gamerscore": 35
+      },
+      {
+        "id": 45,
+        "title": "Guns Blazing",
+        "description": "Awarded for an average score of over 18 per minute of play in Ranked Quick Match games.",
+        "gamerscore": 45
+      },
+      {
+        "id": 46,
+        "title": "Focused Fire",
+        "description": "For killing enemy players faster than 1.7 per minute of play in Ranked Quick Match games.",
+        "gamerscore": 40
+      }
+    ]
+  },
+  "error": null,
+  "metadata_source": "owned RexGlue-extracted title metadata"
+}
