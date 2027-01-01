@@ -108,6 +108,18 @@ These map expansions are optional and aren’t included with the recompilation. 
 </p>
 
 <p align="center">
+  <strong>Supported disc:</strong> the <strong>USA, Europe</strong> disc (En, Fr, De, Es, It), media ID <code>56356074</code>. US and European players use this same disc.
+</p>
+
+<p align="center">
+  <strong>Title update needed:</strong> Title Update 2 for media ID <code>56356074</code> (often labelled "USA"). An update made for another media ID will not work.
+</p>
+
+<p align="center">
+  Germany-only and Japan-only discs are not supported.
+</p>
+
+<p align="center">
   <strong>Windows:</strong> RecompLauncher (recommended) or the standalone ZIP from the Releases section.
 </p>
 
