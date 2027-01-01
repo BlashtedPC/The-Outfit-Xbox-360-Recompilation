@@ -14,7 +14,7 @@
 
 ---
 
-<h2 align="center">RexLiveless, Multiplayer, Leaderboards, Achievements, Progression, and Challenges</h2>
+<h2 align="center">RexLiveless, Multiplayer, Voice Chat, Leaderboards, Achievements, Progression, and Challenges</h2>
 
 - The **RexLiveless Guide** brings back customizable profiles and gamerpics, friends lists, messaging, notifications, game invites, auto sign-in, and customizable Guide themes. Open **Friends** and **Achievements** directly from The Outfit’s menus or via the Guide. Press the tilde key (`~`) or your controller’s **Guide** button to open the **RexLiveless Guide**. You can change the keyboard shortcut in **Keyboard & Mouse → RexLiveless Guide**.
 - **In-game voice chat**: clear 48 kHz voice (Opus), echo cancellation, noise suppression and automatic volume, with a speaker icon on whoever is talking. Push-to-talk or Open Microphone, friends-only, volume and per-player mute.
