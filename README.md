@@ -25,7 +25,7 @@
 - Revisit players from your online matches under **Social → Recent Players**. Open **Games & Apps → Progression** to see your online level, campaign record, achievement progress, and battlefield stats.
 - Unlock the original The Outfit achievements through RexLiveless and RecompLauncher.
 - **Cross-platform play and cross-saves:** Play with friends across compatible platforms and pick up your save on another supported device.
-- **Streamer Mode** hides private messages, invites, and lobby details. The OBS overlay shows public match information only. 
+- **Hide Notifications** stops message, invite and friend request pop-ups from showing, for players who don't want them on screen.
 - **Discord Rich Presence** lets you show when you’re in the menus, playing the campaign, or battling in co-op or versus multiplayer.
 - Take on optional rotating challenges **Friday, Saturday, and Sunday, from 6 p.m. to midnight local time**. Check the right side of the main menu to see what’s live or coming up next. Finish campaign missions again on harder difficulty, dominate the battlefield online by winning matches, or reach a killstreak to earn custom skins, nameplates, and lobby frames.
 - Progress from level 1 to 100 and show off your level next to your name in lobbies.
