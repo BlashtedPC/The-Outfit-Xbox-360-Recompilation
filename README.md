@@ -17,7 +17,7 @@
 <h2 align="center">RexLiveless, Multiplayer, Voice Chat, Leaderboards, Achievements, Progression, and Challenges</h2>
 
 - The **RexLiveless Guide** brings back customizable profiles and gamerpics, friends lists, messaging, notifications, game invites, auto sign-in, and customizable Guide themes. Open **Friends** and **Achievements** directly from The Outfit’s menus or via the Guide. Press the tilde key (`~`) or your controller’s **Guide** button to open the **RexLiveless Guide**. You can change the keyboard shortcut in **Keyboard & Mouse → RexLiveless Guide**.
-- **In-game voice chat**: clear 48 kHz voice (Opus), echo cancellation, noise suppression and automatic volume, with a speaker icon on whoever is talking. Push-to-talk or Open Microphone, friends-only, volume and per-player mute.
+- **In-game voice chat**: clear 48 kHz voice (Opus), echo cancellation, noise suppression and automatic volume, with a speaker icon on whoever is talking. On by default; turn it off in Game Settings, Audio. Push-to-talk or Open Microphone, friends-only, volume and per-player mute.
 - **Cross-game invites**: accept an invite from another RexLiveless recompilation you have installed and jump straight into that game.
 - **Player profiles**: **Invite to Game** and **Invite to Party**, **Compare Achievements** side by side, and your own **Gamer Zone**. **View Friends** is on each card too, though RexLiveless cannot list another player's friends yet, and party chat is not supported yet.
 - Fight your way through Campaign mode solo or bring a friend for some couch co-op, or take the fight online with up to 8 players across modes like Deathmatch, Strategic Victory, and Destructive Mode. Find a match or host your own lobby through RexLiveless.
